@@ -1,0 +1,9 @@
+#write a program to take user's name and age and display
+
+print("enter your name :")
+name = input()
+
+print("enter your age :")
+age = int(input())
+
+print(f"Hello {name}, you will turn {age +1} next year")
