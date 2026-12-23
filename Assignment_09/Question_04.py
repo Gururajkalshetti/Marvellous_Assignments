@@ -1,3 +1,5 @@
+# 4. Write a program which accepts one number and prints all even numbers till that number.
+
 def cube(X):
     Result = 0
     Result = X * X * X

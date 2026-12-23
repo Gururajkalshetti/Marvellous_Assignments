@@ -1,3 +1,5 @@
+# 5. Write a program which accepts one number and prints all odd numbers till that number.
+
 def div(num):
     Result = 0
     if (num %3 == 0 and num %5 == 0):

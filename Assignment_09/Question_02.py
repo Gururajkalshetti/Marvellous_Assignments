@@ -1,3 +1,5 @@
+# 2. Write a program which accepts one number and prints sum of first N natural numbers.
+
 def ChkGreater(No1, No2):
     Result = 0
     if(No1 > No2):
