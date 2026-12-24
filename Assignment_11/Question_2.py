@@ -1,3 +1,5 @@
+# 2. Write a program which accepts one number and checks whether it is prime or not.
+
 def main():
     Data = []
     size = int(input("Enter No of Elements:"))

@@ -1,3 +1,5 @@
+# 4. Write a program which accepts one number and prints reverse of that number.
+
 def reverse(Num):
     order = []
     for x in range(len(Num) -1, -1, -1):

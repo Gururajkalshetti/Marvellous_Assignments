@@ -1,3 +1,5 @@
+#  3. Write a program which accepts one number and prints sum of digits.
+
 def sum(Element):
     No = 0
 
